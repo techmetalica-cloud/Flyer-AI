@@ -1,0 +1,25 @@
+/* Minimal styles so the app looks decent without Tailwind */
+:root{
+  --bg:#f8fafc; --card:#ffffff; --muted:#6b7280; --accent:#0ea5e9;
+}
+*{box-sizing:border-box}
+html,body,#root{height:100%; margin:0; font-family:Inter, Arial, sans-serif; background:var(--bg);}
+.app{padding:18px; max-width:1200px; margin:0 auto;}
+.controls{display:flex;flex-direction:column;gap:12px;width:320px}
+.row{display:flex;gap:12px;align-items:center}
+.card{background:var(--card);border-radius:12px;padding:12px;box-shadow:0 6px 18px rgba(2,6,23,0.08)}
+.button{padding:10px 14px;border-radius:8px;border:1px solid #e6edf3;background:linear-gradient(180deg,#ffffff,#f3f7fb);cursor:pointer}
+.previewWrap{flex:1}
+.previewCanvas{width:100%;height:auto;display:block;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(2,6,23,0.12)}
+.controlsTop{display:flex;gap:12px;align-items:center}
+textarea{width:100%;min-height:80px;padding:8px;border-radius:8px;border:1px solid #dbe7f0}
+.inputFile{padding:8px}
+.small{font-size:13px;color:var(--muted)}
+.previewInner{background:#fff; width:794px; height:1123px; position:relative; margin:0 auto}
+.brand{position:absolute;right:12px;top:12px;padding:6px 10px;border-radius:8px;font-weight:700}
+.title{position:absolute;left:40px;top:60px;font-size:40px;font-weight:800;color:#fff;max-width:680px}
+.subtitle{position:absolute;left:40px;top:180px;width:700px;color:#fff;font-size:18px}
+.bullets{position:absolute;left:40px;top:270px;width:700px;color:#fff}
+.cta{position:absolute;left:40px;top:470px}
+.contact{position:absolute;left:40px;bottom:36px}
+.badge{display:inline-block;padding:6px 8px;border-radius:8px;font-size:13px;color:#fff}
